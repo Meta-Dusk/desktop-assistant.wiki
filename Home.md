@@ -17,26 +17,3 @@ Click twice to exit.
 ### Left Click + Drag
 
 Will move Miku around.
-
-## Features
-
-1. Hatsune Miku
-2. Randomized Movement
-3. Randomized Messages
-4. Different Expressions
-5. Flips
-6. Animations
-7. A Menu
-
-## Planned Features
-
-1. SFX
-2. More Easter Eggs
-3. Extensive Menus **< (In Development in Experimental)**
-4. Settings Menu **< (In Development in Experimental)**
-5. Minigames
-6. Make Miku an actual "Desktop Assistant" and not just a pet
-
-## Unintended Behaviors
-
-- You can run multiple instances of Miku, by just simply running the executable again; the result is a shocker... **Mikus Galore!** (This is a bit buggy, but works, and may or may not use a lot of your pc's resources)
