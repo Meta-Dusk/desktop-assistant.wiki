@@ -1,1 +1,1 @@
-This is a footer
+# Wiki for v0.4.0
