@@ -1,18 +1,6 @@
-Please do report any issues found that are not solvable with the fixes provided below:
+# The Known Issues
 
-### Fix 1
-
-Relaunch the app. Refer to the [Controls](#controls) section.
-
-### Fix 2
-
-Move Miku around your screen, then stop. Refer to the [Controls](#controls) section.
-
-### Fix 3
-
-Open a menu. Refer to the [Controls](#controls) section.
-
-### The Known Issues
+The issues found below are discovered through my solo dev-testing. So, these may or may not be reproducible on other machines.
 
 1. Miku, the window, or the speech bubble appears to be stretched, clipped, or stretched.
     - Try [Fix 3](#fix-3) first then [Fix 1](#fix-1) if it doesn't work.
@@ -33,3 +21,19 @@ Open a menu. Refer to the [Controls](#controls) section.
 7. **(Potentially Fixed)** When launching the app, it sometimes refuses to show itself, thus forcing the app to become a background process, which can only be exited by ending it in the task manager, which is very inconvenient.
     - You can try [Fix 1](#fix-1) but I sure hope this doesn't happen **at all**.
     - I've implemented a hot fix for this, and the possible reason for this issue, is with how `flet` handles page visibility, when it has been initially set to `False`.
+
+# Known Fixes
+
+Please do report any issues found that are not solvable with the fixes provided below:
+
+## Fix 1
+
+Relaunch the app. Refer to the [Controls](#controls) section.
+
+## Fix 2
+
+Move Miku around your screen, then stop. Refer to the [Controls](#controls) section.
+
+## Fix 3
+
+Open a menu. Refer to the [Controls](#controls) section.
