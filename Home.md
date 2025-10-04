@@ -4,7 +4,7 @@ Even though the actual app name is **MikuMiku App**, I have plans of making feat
 
 # Preview
 
-Below is a preview of what you'd expect with the app (which is the latest release: v0.4.0):
+Below is a preview of what you'd expect with the app (as of version `0.4.X` and above):
 
 ![MikuMiku App v0.4.0 Preview GIF](https://github.com/user-attachments/assets/743c5e1e-82b9-4eb1-bb8c-a431f940287e)
 
