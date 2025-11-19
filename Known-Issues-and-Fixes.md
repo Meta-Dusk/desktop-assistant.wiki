@@ -1,11 +1,11 @@
-Please do report any issues found that are not solvable with the fixes provided in the tables below:
+Please do report any issues found that are not solvable with the fixes provided in the tables below (the list below also includes old issues):
 
 # Known Issues List
 
 | No. | Issue | Description | Any Fixes? | Is it Fixed? |
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | 1 | ~Miku, the window, or the speech bubble appears to be stretched, clipped, or stretched.~ | This issue could be because of how `Flet` handles transparent windows. | Try **Fix No. 3** first then **Fix No. 1** if it doesn't work. | Should be fixed by now. |
-| 2 | A border around Miku appears during app launch. | This issue could also be because of how `Flet` handles transparent windows. | Try **Fix No. 1**. | Nope, only occurs sometimes. |
+| 2 | ~A border around Miku appears during app launch.~ | This issue could also be because of how `Flet` handles transparent windows. | Try **Fix No. 1**. | Should be fixed by now. |
 | 3 | Miku suddenly stops her idle animation. | This issue occurs when clicking her registers as a drag event, but is immediately canceled, resulting in the events not registering correctly. | Try **Fix No. 2**. | Only occurs during overlapping action registers. |
 | 4 | After dragging Miku, her position doesn't update, and will return to her initial position pre-drag; happens occasionally, but nothing serious. | This issue is still under scrutiny. | Fixes itself. | Occurs rarely, and probably also during overlapping action registers. |
 | 5 | Miku's randomized movement anchor is misplaced once dragged off-screen at the bottom; only happens if you intentionally drag her way below bounds of the monitor. | This issue is still under scrutiny. | Fixes itself if you just don't drag her way below the boundaries of your monitor. | Happens all the time based on my testing. |
